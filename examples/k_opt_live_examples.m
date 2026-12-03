@@ -1,19 +1,16 @@
-addpath(fullfile(fileparts(mfilename('fullpath')), '..', 'src'));
+function kopt_live_examples()
 %% Representation-Covariant Higher-Order Optimization: Live MATLAB Benchmark
 % Reference Implementation for:
 %   Yalincak, U. U. (2026). "Representation-Covariant Higher-Order Optimization
 %   via Two-Sided Operator Transformations over K-Algebras Using Tensors."
 %   Zenodo. https://doi.org/10.5281/ZENODO.24751051
-%
-% Step through each section (Ctrl+Enter) to test L_n optimizability across:
-%   1. (1,3) Minkowski Spacetime System (Indefinite Lorentzian Signature)
-%   2. Singing Contest in Complex Numbers C (Scalar Readout vs. Pareto Cone)
-%   3. Rank-4 Riemannian Curvature Tensor R^rho_{sigma mu nu} (Antisymmetry & Tidal Min)
 
 clear; clc;
 fprintf('====================================================================\n');
 fprintf('  K-ALGEBRA TWO-SIDED OPERATOR OPTIMIZATION SUITE (DOI: 24751051)\n');
 fprintf('====================================================================\n\n');
+
+(fullfile(fileparts(mfilename('fullpath')), '..', 'src'));
 
 %% 1. (1,3) SPACETIME SYSTEM (MINKOWSKI PROPER-TIME ACTION)
 % Raw input x = [t (s); x1 (m); x2 (m); x3 (m)] -> heterogeneous physical units.
@@ -186,7 +183,6 @@ function Y = mode_n_product(X, M, mode)
 end
 
 function H = complex_step_hessian(fun, u)
-    % Second-order finite-difference Hessian for scalar readout functions
     d = length(u);
     H = zeros(d, d);
     h = 1e-5;
@@ -199,4 +195,5 @@ function H = complex_step_hessian(fun, u)
             H(j,i) = val;
         end
     end
+end
 end

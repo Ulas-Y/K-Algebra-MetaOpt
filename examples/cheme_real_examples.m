@@ -1,3 +1,9 @@
+function cheme_real_examples()
+%% Real Chemical Engineering Benchmarks (d = 1 Real Algebra Collapse)
+clear; clc;
+d = 1;
+C = cayley_dickson_C(d);
+
 addpath(fullfile(fileparts(mfilename('fullpath')), '..', 'src'));
 %% Real Chemical Engineering Benchmarks (d = 1 Real Algebra Collapse)
 % Uses: global_zmax_solver.m, compute_tensor_optimization.m, cayley_dickson_C.m
@@ -125,4 +131,5 @@ function [Z, hyd] = f_valve_sizing(X)
     if nargout > 1
         hyd = struct('vel', vel, 'Re', Re, 'dP_pipe', dP_pipe, 'dP_valve', dP_valve, 'auth', auth);
     end
+end
 end
