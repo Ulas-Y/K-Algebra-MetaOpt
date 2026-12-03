@@ -1,3 +1,4 @@
+addpath(fullfile(fileparts(mfilename('fullpath')), '..', 'src'));
 %% Representation-Covariant Higher-Order Optimization: Live MATLAB Benchmark
 % Reference Implementation for:
 %   Yalincak, U. U. (2026). "Representation-Covariant Higher-Order Optimization

@@ -1,3 +1,4 @@
+addpath(fullfile(fileparts(mfilename('fullpath')), '..', 'src'));
 %% Real Chemical Engineering Benchmarks (d = 1 Real Algebra Collapse)
 % Uses: global_zmax_solver.m, compute_tensor_optimization.m, cayley_dickson_C.m
 clear; clc;
