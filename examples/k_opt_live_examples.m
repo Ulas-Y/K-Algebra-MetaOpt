@@ -10,7 +10,7 @@ fprintf('====================================================================\n'
 fprintf('  K-ALGEBRA TWO-SIDED OPERATOR OPTIMIZATION SUITE (DOI: 24751051)\n');
 fprintf('====================================================================\n\n');
 
-(fullfile(fileparts(mfilename('fullpath')), '..', 'src'));
+addpath(fullfile(fileparts(mfilename('fullpath')), '..', 'src'));
 
 %% 1. (1,3) SPACETIME SYSTEM (MINKOWSKI PROPER-TIME ACTION)
 % Raw input x = [t (s); x1 (m); x2 (m); x3 (m)] -> heterogeneous physical units.
