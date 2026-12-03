@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or framework, please cite the accompanying preprint."
+title: "Representation-Covariant Higher-Order Optimization via Two-Sided Operator Transformations over K-Algebras Using Tensors"
+authors:
+  - family-names: "Yalıncak"
+    given-names: "Ünal Ulaş"
+    orcid: "https://orcid.org/0009-0004-9063-3852"
+doi: "10.5281/ZENODO.24751051"
+url: "https://github.com/Ulas-Y/K-Algebra-MetaOpt"

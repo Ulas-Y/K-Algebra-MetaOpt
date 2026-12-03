@@ -1,0 +1,13 @@
+name: Octave Verification Suite
+on: [push, pull_request]
+
+jobs:
+  run-benchmarks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install GNU Octave
+        run: sudo apt-get update && sudo apt-get install -y octave
+      - name: Run Chemical Engineering & Hypercomplex Tests
+        run: |
+          octave --no-gui --eval "addpath('src'); run('examples/cheme_real_examples.m');"
