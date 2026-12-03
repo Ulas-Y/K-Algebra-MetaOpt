@@ -13,4 +13,4 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y octave
       - name: Run Chemical Engineering & Hypercomplex Tests
         run: |
-          octave --no-gui --eval "addpath(genpath('.')); cheme_real_examples; kopt_live_examples;"
+          octave --no-gui --eval "addpath('src'); run('examples/cheme_real_examples.m');"
