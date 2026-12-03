@@ -13,7 +13,7 @@ K-Algebra-MetaOpt/
 │   └── global_zmax_solver.m
 ├── examples/
 │   ├── cheme_real_examples.m
-│   └── kopt_live_examples.m
+│   └── k_opt_live_examples.m
 ├── .github/workflows/
 │   └── octave-ci.yml
 ├── CITATION.cff
